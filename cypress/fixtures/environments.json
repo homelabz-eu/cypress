@@ -1,0 +1,17 @@
+{
+    "dev": {
+        "enqueuer": "https://dev.enqueuer.homelabz.eu"
+    },
+    "stg": {
+        "enqueuer": "https://stg.enqueuer.homelabz.eu"
+    },
+    "prod": {
+        "enqueuer": "https://enqueuer.homelabz.eu"
+    },
+    "local": {
+        "enqueuer": "http://localhost:8081"
+    },
+    "ephemeral": {
+        "enqueuer": "PLACEHOLDER_WILL_BE_OVERRIDDEN"
+    }
+}
